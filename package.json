@@ -1,0 +1,50 @@
+{
+  "name": "advanced-zustand",
+  "version": "1.0.0",
+  "description": "一个限定react框架的基于zustand状态管理的工具库，支持多实例创建和store类型自动推理",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "node ./esbuild.config.mjs && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "prepack": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "zustand",
+    "react",
+    "type inference",
+    "multiple instances"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "immer": "^11.1.18",
+    "reselect": "^5.2.0",
+    "zundo": "^2.3.0",
+    "zustand": "^5.0.15"
+  },
+  "peerDependencies": {
+    "react": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "esbuild": "^0.28.2",
+    "react": "^19.2.8",
+    "typescript": "^7.0.2"
+  }
+}
